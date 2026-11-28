@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main id="app">
+    <p class="muted" id="status" data-i18n="readingPage"></p>
+
+    <section id="result" hidden>
+      <p class="shop" id="shop"></p>
+      <h1 id="title"></h1>
+
+      <div class="figure">
+        <span class="big" id="sold"></span>
+        <span class="unit" id="soldLabel" data-i18n="soldLast30"></span>
+      </div>
+      <p class="pill" id="pill" hidden></p>
+
+      <button id="open" type="button" data-i18n="openOnShop"></button>
+
+      <div id="history" hidden>
+        <p class="label" data-i18n="previousReadings"></p>
+        <ul id="historyList"></ul>
+      </div>
+    </section>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

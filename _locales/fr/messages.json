@@ -1,0 +1,66 @@
+{
+  "extName": {
+    "message": "Ventes Shop"
+  },
+  "extDescription": {
+    "message": "Sur une fiche produit Shopify, affiche sur l'icône ce que l'app Shop dit des ventes des 30 derniers jours."
+  },
+  "commandOpen": {
+    "message": "Ouvrir Ventes Shop"
+  },
+  "readingPage": {
+    "message": "Lecture de la page…"
+  },
+  "readingShop": {
+    "message": "Lecture de Shop…"
+  },
+  "openProductPage": {
+    "message": "Ouvre une fiche produit d'une boutique Shopify."
+  },
+  "cannotRead": {
+    "message": "Chrome ne laisse pas lire cette page."
+  },
+  "shopifyNoProduct": {
+    "message": "Boutique Shopify, mais pas de produit trouvé sur cette page."
+  },
+  "notShopifyProduct": {
+    "message": "Ce n'est pas une fiche produit Shopify."
+  },
+  "shopNoAnswer": {
+    "message": "Shop ne répond pas. Réessaie dans un instant."
+  },
+  "notOnShop": {
+    "message": "Ce produit n'est pas sur Shop."
+  },
+  "shopCheck": {
+    "message": "Shop demande une vérification. Ouvre la page une fois, puis réessaie."
+  },
+  "openOnShop": {
+    "message": "Ouvrir sur Shop"
+  },
+  "soldLast30": {
+    "message": "vendus sur 30 jours"
+  },
+  "noFigure": {
+    "message": "Shop n'affiche pas de chiffre"
+  },
+  "onShop": {
+    "message": "Sur Shop : « $TEXT$ »",
+    "placeholders": {
+      "text": {
+        "content": "$1"
+      }
+    }
+  },
+  "previousReadings": {
+    "message": "Relevés précédents"
+  },
+  "badgeTitle": {
+    "message": "Shop : $TIER$ vendus sur 30 jours",
+    "placeholders": {
+      "tier": {
+        "content": "$1"
+      }
+    }
+  }
+}

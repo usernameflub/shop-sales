@@ -1,0 +1,26 @@
+:root { color-scheme: light dark; --fg: #111; --muted: #777; --line: #e5e5e5; --bg: #fff; }
+@media (prefers-color-scheme: dark) { :root { --fg: #f2f2f2; --muted: #999; --line: #333; --bg: #1c1c1c; } }
+
+* { box-sizing: border-box; }
+body { margin: 0; width: 300px; background: var(--bg); color: var(--fg);
+  font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+main { padding: 16px; }
+
+.muted { color: var(--muted); margin: 0; }
+.shop { color: var(--muted); margin: 0 0 2px; font-size: 12px; }
+h1 { font-size: 15px; font-weight: 600; margin: 0 0 14px; }
+
+.figure { display: flex; align-items: baseline; gap: 8px; }
+.big { font-size: 40px; font-weight: 700; letter-spacing: -0.02em; line-height: 1; }
+.unit { color: var(--muted); }
+.pill { margin: 8px 0 0; font-size: 12px; color: var(--muted); }
+
+button { margin-top: 16px; width: 100%; padding: 9px 12px; border: 0; border-radius: 8px;
+  background: var(--fg); color: var(--bg); font: inherit; font-weight: 600; cursor: pointer; }
+button:hover { opacity: .85; }
+
+#history { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); }
+.label { margin: 0 0 6px; font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+ul { list-style: none; margin: 0; padding: 0; }
+li { display: flex; justify-content: space-between; padding: 2px 0; }
+li span:first-child { color: var(--muted); }

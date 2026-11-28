@@ -1,0 +1,66 @@
+{
+  "extName": {
+    "message": "Shop Sales"
+  },
+  "extDescription": {
+    "message": "On any Shopify product page, shows on the toolbar icon what the Shop app says about the last 30 days of sales."
+  },
+  "commandOpen": {
+    "message": "Open Shop Sales"
+  },
+  "readingPage": {
+    "message": "Reading the page…"
+  },
+  "readingShop": {
+    "message": "Reading Shop…"
+  },
+  "openProductPage": {
+    "message": "Open a product page from a Shopify store."
+  },
+  "cannotRead": {
+    "message": "Chrome doesn't allow reading this page."
+  },
+  "shopifyNoProduct": {
+    "message": "This is a Shopify store, but no product was found on this page."
+  },
+  "notShopifyProduct": {
+    "message": "This isn't a Shopify product page."
+  },
+  "shopNoAnswer": {
+    "message": "Shop isn't answering. Try again in a moment."
+  },
+  "notOnShop": {
+    "message": "This product isn't on Shop."
+  },
+  "shopCheck": {
+    "message": "Shop is asking for a check. Open the page once, then try again."
+  },
+  "openOnShop": {
+    "message": "Open on Shop"
+  },
+  "soldLast30": {
+    "message": "sold in the last 30 days"
+  },
+  "noFigure": {
+    "message": "Shop shows no figure"
+  },
+  "onShop": {
+    "message": "On Shop: “$TEXT$”",
+    "placeholders": {
+      "text": {
+        "content": "$1"
+      }
+    }
+  },
+  "previousReadings": {
+    "message": "Previous readings"
+  },
+  "badgeTitle": {
+    "message": "Shop: $TIER$ sold in the last 30 days",
+    "placeholders": {
+      "tier": {
+        "content": "$1"
+      }
+    }
+  }
+}
