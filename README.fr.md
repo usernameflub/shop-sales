@@ -1,4 +1,4 @@
-# Ventes Shop : le chiffre de ventes de Shop sur n'importe quelle fiche produit Shopify
+# Shop Sales : le chiffre de ventes de Shop sur n'importe quelle fiche produit Shopify
 
 *[English version](README.md)*
 
@@ -35,7 +35,7 @@ L'extension n'est pas sur le Chrome Web Store. Elle se charge depuis ce dépôt 
 2. Ouvre `chrome://extensions` dans Chrome.
 3. Active le **Mode développeur** (en haut à droite).
 4. Clique sur **Charger l'extension non empaquetée** et choisis le dossier qui contient `manifest.json`.
-5. Épingle l'icône : la pièce de puzzle dans la barre d'outils, puis la punaise à côté de *Ventes Shop*.
+5. Épingle l'icône : la pièce de puzzle dans la barre d'outils, puis la punaise à côté de *Shop Sales*.
 
 Pour mettre à jour, remplace le contenu du dossier (ou `git pull`), puis clique sur la flèche de rechargement de l'extension dans `chrome://extensions`.
 

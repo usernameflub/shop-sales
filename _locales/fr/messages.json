@@ -1,12 +1,12 @@
 {
   "extName": {
-    "message": "Ventes Shop"
+    "message": "Shop Sales"
   },
   "extDescription": {
     "message": "Sur une fiche produit Shopify, affiche sur l'icône ce que l'app Shop dit des ventes des 30 derniers jours."
   },
   "commandOpen": {
-    "message": "Ouvrir Ventes Shop"
+    "message": "Ouvrir Shop Sales"
   },
   "readingPage": {
     "message": "Lecture de la page…"
